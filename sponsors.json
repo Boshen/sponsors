@@ -111939,19 +111939,25 @@
       }
     },
     "isOneTime": false,
-    "monthlyDollars": 100,
+    "monthlyDollars": 1,
     "privacyLevel": "PUBLIC",
     "createdAt": "2026-11-03T19:05:28.248Z",
     "raw": {
-      "id": "or_5lAiuifgOE319x0io0eeW",
-      "createdAt": "2026-11-03T19:05:28.248Z",
-      "frequency": "MONTHLY",
-      "status": "ACTIVE",
-      "tier": null,
-      "amount": {
-        "value": 100
+      "type": "CREDIT",
+      "kind": "CONTRIBUTION",
+      "id": "a0aafe0f-a3d7-41b7-9b2b-373c294fc0f9",
+      "order": {
+        "id": "or_5lAiuifgOE319x0io0eeW",
+        "status": "CANCELLED",
+        "frequency": "MONTHLY",
+        "tier": null,
+        "createdAt": "2026-11-03T19:05:28.248Z",
+        "amount": {
+          "value": 100
+        }
       },
-      "totalDonations": {
+      "createdAt": "2026-11-03T19:05:30.946Z",
+      "amount": {
         "value": 1
       },
       "fromAccount": {
@@ -111959,6 +111965,7 @@
         "id": "8k03reyd-5agmq50k-0egplbwo-z7j4nxv9",
         "slug": "buy-tiktok-followers-co",
         "type": "ORGANIZATION",
+        "githubHandle": null,
         "socialLinks": [
           {
             "url": "https://buytiktokfollowers.co/",
