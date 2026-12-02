@@ -32940,7 +32940,7 @@
         "value": 5
       },
       "totalDonations": {
-        "value": 130
+        "value": 135
       },
       "fromAccount": {
         "name": "kzhrk",
@@ -35245,7 +35245,7 @@
         "value": 10
       },
       "totalDonations": {
-        "value": 155
+        "value": 165
       },
       "fromAccount": {
         "name": "Arciom Picikin",
@@ -44815,7 +44815,7 @@
         "value": 5
       },
       "totalDonations": {
-        "value": 75
+        "value": 80
       },
       "fromAccount": {
         "name": "Mikel Software",
@@ -57926,7 +57926,7 @@
         "value": 100
       },
       "totalDonations": {
-        "value": 1200
+        "value": 1300
       },
       "fromAccount": {
         "name": "N-iX Ltd",
@@ -67069,7 +67069,7 @@
         "value": 100
       },
       "totalDonations": {
-        "value": 1200
+        "value": 1300
       },
       "fromAccount": {
         "name": "Miro",
@@ -80030,7 +80030,7 @@
         "value": 200
       },
       "totalDonations": {
-        "value": 1600
+        "value": 1800
       },
       "fromAccount": {
         "name": "Persona",
@@ -83304,7 +83304,7 @@
         "value": 20
       },
       "totalDonations": {
-        "value": 160
+        "value": 180
       },
       "fromAccount": {
         "name": "Sunil Pai",
@@ -87380,7 +87380,7 @@
         "value": 5
       },
       "totalDonations": {
-        "value": 40
+        "value": 45
       },
       "fromAccount": {
         "name": "Electric UI",
@@ -98907,7 +98907,7 @@
         "value": 5
       },
       "totalDonations": {
-        "value": 20
+        "value": 25
       },
       "fromAccount": {
         "name": "Trevor Burnham",
@@ -100976,7 +100976,7 @@
         "value": 5
       },
       "totalDonations": {
-        "value": 20
+        "value": 25
       },
       "fromAccount": {
         "name": "Eric Taylor",
@@ -103255,7 +103255,7 @@
         "value": 20
       },
       "totalDonations": {
-        "value": 60
+        "value": 80
       },
       "fromAccount": {
         "name": "Luke Page",
@@ -104455,7 +104455,7 @@
       }
     },
     "isOneTime": false,
-    "monthlyDollars": 5,
+    "monthlyDollars": -1,
     "privacyLevel": "PUBLIC",
     "tierName": "☕️ Backer",
     "createdAt": "2026-09-26T20:01:09.187Z",
@@ -104463,7 +104463,7 @@
       "id": "or_M6NkUzfxv0YYXDRsT5rwH",
       "createdAt": "2026-09-26T20:01:09.187Z",
       "frequency": "MONTHLY",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "tier": {
         "name": "☕️ Backer"
       },
